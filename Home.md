@@ -26,7 +26,7 @@ os.getcwd()
 data = pd.read_excel('filename.xlsx', dtype = {'col1': str, 'col2': str})
 data
 
-# change NaN as blank strings 
+#change NaN as blank strings 
 #note: NaN is treated as a float in python
 data.replace(np.nan, "", inplace=True)
 
